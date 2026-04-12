@@ -4,7 +4,7 @@ DevVerse is an **AI-powered software development pipeline** that automatically t
 
 The system orchestrates multiple **AI specialist agents** using **CrewAI**, enhanced with **Retrieval-Augmented Generation (RAG)**, **vector search**, **knowledge graphs**, and **artifact persistence**.
 
-Instead of a single LLM generating everything, DevVerse simulates a **real development team workflow**.
+Instead of a single LLM generating everything, DevVerse simulates a **real development team workflow**...
 
 ---
 
